@@ -1,0 +1,19 @@
+{
+  "horizon_days": 5,
+  "naive_random_walk_5d": {
+    "RMSE": 14.5864,
+    "MAE": 8.4655,
+    "MAPE": 2.8447,
+    "R2": 0.99296,
+    "Dir_Acc_Pct": 50.02,
+    "Return_MAE_bps": 285.63
+  },
+  "xgboost_5d": {
+    "RMSE": 14.5691,
+    "MAE": 8.3951,
+    "MAPE": 2.8224,
+    "R2": 0.99298,
+    "Dir_Acc_Pct": 56.8,
+    "Return_MAE_bps": 282.31
+  }
+}

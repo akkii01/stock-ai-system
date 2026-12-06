@@ -1,0 +1,88 @@
+project:
+  name: "Northgate AI Stock Predictor & Portfolio Optimization System"
+  organisation: "Northgate Quantitative Research (NQR)"
+  version: "1.0.0"
+  random_seed: 42
+
+data:
+  universe:
+    - "AAPL"
+    - "MSFT"
+    - "JPM"
+    - "XOM"
+    - "JNJ"
+    - "PG"
+    - "NVDA"
+    - "KO"
+    - "CAT"
+    - "HD"
+  benchmark: "^GSPC"
+  volatility_index: "^VIX"
+  macro_series:
+    - "DGS10"
+    - "DGS3MO"
+    - "CPIAUCSL"
+    - "UNRATE"
+  start_date: "2015-01-01"
+  macro_start_date: "2014-10-01"
+  end_date: "2026-12-05"
+  target_ticker_default: "AAPL"
+
+paths:
+  raw_prices: "data/raw/prices.parquet"
+  raw_macro: "data/raw/macro.parquet"
+  raw_news: "data/raw/news_headlines.parquet"
+  ingestion_meta: "data/raw/ingestion_metadata.json"
+  cleaned_panel: "data/processed/cleaned_panel.parquet"
+  market_indices: "data/processed/market_indices.parquet"
+  macro_aligned: "data/processed/macro_aligned.parquet"
+  quarantine_ohlc: "data/processed/quarantine_ohlc_violations.csv"
+  features_panel: "data/processed/features_panel.parquet"
+  feature_meta: "data/processed/feature_metadata.json"
+  sentiment_daily: "data/processed/sentiment_daily.parquet"
+  data_quality_report: "reports/data_quality.md"
+  figures_dir: "reports/figures"
+  models_dir: "models"
+
+cleaning:
+  ffill_limit_days: 3
+  rolling_zscore_window: 63
+  rolling_zscore_threshold: 5.0
+  iqr_multiplier: 1.5
+
+features:
+  ma_windows: [10, 20, 50, 200]
+  rsi_window: 14
+  vol_window: 21
+  bb_window: 20
+  atr_window: 14
+  target_lags: [1, 2, 3, 5, 10]
+  sequence_length: 60
+  forecast_horizon: 1
+
+splitting:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  ts_cv_splits: 5
+
+deep_learning:
+  epochs: 80
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  dropout: 0.2
+  patience: 12
+
+portfolio:
+  risk_free_rate: 0.04
+  max_asset_weight: 0.25
+  monte_carlo_simulations: 20000
+  rebalance_band: 0.05
+
+recommendation:
+  weight_forecast: 0.50
+  weight_sentiment: 0.25
+  weight_risk: 0.25
+  buy_threshold: 0.15
+  sell_threshold: -0.15

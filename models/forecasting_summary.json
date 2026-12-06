@@ -1,0 +1,59 @@
+{
+  "best_model_name": "LSTM",
+  "best_model_family": "Deep Learning (PyTorch)",
+  "best_model_key": "lstm",
+  "best_model_metrics": {
+    "Family": "Deep Learning (PyTorch)",
+    "Model": "LSTM",
+    "RMSE": 7.1635,
+    "MAE": 3.8664,
+    "MAPE": 1.238,
+    "R2": 0.9984,
+    "Dir_Acc_Pct": 52.13,
+    "Return_MAE_bps": 123.82
+  },
+  "naive_baseline_metrics": {
+    "Family": "Baseline",
+    "Model": "Naive Random Walk",
+    "RMSE": 7.1756,
+    "MAE": 3.8739,
+    "MAPE": 1.2391,
+    "R2": 0.9984,
+    "Dir_Acc_Pct": 49.86,
+    "Return_MAE_bps": 124.02
+  },
+  "beats_naive_mae": true,
+  "beats_naive_dir_acc": true,
+  "val_q90_relative_halfwidth": {
+    "ridge": 0.0235,
+    "rf": 0.02336,
+    "xgb": 0.02343,
+    "svr": 0.02358,
+    "lstm": 0.02353,
+    "gru": 0.0235,
+    "bilstm": 0.02356,
+    "transformer": 0.02354
+  },
+  "dl_diagnostics": {
+    "LSTM": {
+      "best_val_huber_loss": 0.271708,
+      "epochs_before_stop": 25,
+      "val_q90_rel_halfwidth": 0.02353
+    },
+    "GRU": {
+      "best_val_huber_loss": 0.271034,
+      "epochs_before_stop": 13,
+      "val_q90_rel_halfwidth": 0.0235
+    },
+    "Bidirectional LSTM": {
+      "best_val_huber_loss": 0.271196,
+      "epochs_before_stop": 17,
+      "val_q90_rel_halfwidth": 0.02356
+    },
+    "Transformer": {
+      "best_val_huber_loss": 0.271779,
+      "epochs_before_stop": 23,
+      "val_q90_rel_halfwidth": 0.02354
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "as_of_date": "2026-12-03",
+  "forecast_model_used": "LSTM",
+  "signal_weights": {
+    "forecast": 0.5,
+    "sentiment": 0.25,
+    "risk_discount": 0.25
+  },
+  "decision_thresholds": {
+    "buy_gte": 0.15,
+    "sell_lte": -0.15,
+    "rebalance_band": 0.05
+  },
+  "current_action_counts": {
+    "HOLD": 6,
+    "BUY": 2,
+    "SELL": 2
+  },
+  "backtest_hit_rate_oos": {
+    "buy_calls": 1016,
+    "buy_hit_rate_pct": 51.87,
+    "sell_calls": 997,
+    "sell_hit_rate_pct": 47.34,
+    "buy_and_hold_positive_day_rate_pct": 52.08,
+    "signal_tilted_cum_return_pct": 38.02,
+    "buy_and_hold_cum_return_pct": 33.62,
+    "signal_tilted_sharpe": 1.4064,
+    "buy_and_hold_sharpe": 1.5142
+  },
+  "disclaimer": "Educational research and decision-support output only. Not financial advice."
+}

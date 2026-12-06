@@ -1,0 +1,10 @@
+Family,Model,RMSE,MAE,MAPE,R2,Dir_Acc_Pct,Return_MAE_bps
+Baseline,Naive Random Walk,7.1756,3.8739,1.2391,0.9984,49.86,124.02
+Classical ML,Linear / Ridge Regression,7.1883,3.8878,1.2437,0.99839,50.19,124.39
+Classical ML,Random Forest,7.2051,3.8938,1.2457,0.99838,51.58,124.53
+Classical ML,XGBoost,7.184,3.8742,1.2391,0.99839,52.19,123.93
+Classical ML,SVR (RBF Kernel),7.2189,3.901,1.2486,0.99838,50.58,124.83
+Deep Learning (PyTorch),LSTM,7.1635,3.8664,1.238,0.9984,52.13,123.82
+Deep Learning (PyTorch),GRU,7.191,3.8767,1.2411,0.99839,52.08,124.06
+Deep Learning (PyTorch),Bidirectional LSTM,7.1835,3.8757,1.2403,0.99839,52.08,124.02
+Deep Learning (PyTorch),Transformer,7.1733,3.871,1.239,0.9984,52.08,123.9

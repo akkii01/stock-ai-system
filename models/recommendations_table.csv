@@ -1,0 +1,11 @@
+ticker,last_adj_close,predicted_next_close,forecast_signal,sentiment_signal,risk_signal,composite_score,recommendation,raw_ann_vol_pct,raw_beta,rationale
+NVDA,150.57000732421875,151.1549,0.9673,-0.238,0.9424,0.1886,BUY,49.16,1.7994,Bullish model forecast; negative finbert news tone; elevated volatility/beta discount.
+MSFT,467.1099853515625,467.9806,0.3007,0.01,-0.1082,0.1799,BUY,27.63,1.1721,Bullish model forecast; neutral news tone.
+JNJ,264.3800048828125,264.5965,-0.279,0.294,-0.6416,0.0944,HOLD,18.52,0.4596,Bearish model forecast; positive finbert news tone; defensive low-risk profile.
+KO,94.8499984741211,94.9143,-0.2959,0.222,-0.4682,0.0246,HOLD,17.9,0.4907,Bearish model forecast; positive finbert news tone; defensive low-risk profile.
+PG,175.14999389648438,175.208,-0.4292,-0.032,-0.6837,-0.0517,HOLD,18.72,0.481,Bearish model forecast; neutral news tone; defensive low-risk profile.
+AAPL,346.8500061035156,347.1893,-0.158,-0.032,-0.0464,-0.0754,HOLD,28.61,1.1666,Bearish model forecast; neutral news tone.
+HD,354.8699951171875,355.0611,-0.3318,-0.066,-0.2853,-0.1111,HOLD,24.52,0.9276,Bearish model forecast; neutral news tone; defensive low-risk profile.
+JPM,320.9100036621094,321.1437,-0.2649,-0.046,-0.0169,-0.1397,HOLD,26.83,1.0753,Bearish model forecast; neutral news tone.
+CAT,596.1099853515625,596.5434,-0.1485,-0.078,0.3499,-0.1812,SELL,31.25,1.113,Neutral model forecast; neutral news tone; elevated volatility/beta discount.
+XOM,161.3699951171875,161.4538,-0.3648,0.308,0.4185,-0.21,SELL,27.46,0.7431,Bearish model forecast; positive finbert news tone; elevated volatility/beta discount.

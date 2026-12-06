@@ -1,0 +1,161 @@
+{
+  "universe_size": 10,
+  "date_range": [
+    "2015-01-02",
+    "2026-12-04"
+  ],
+  "trading_days": 2999,
+  "stationarity_summary": {
+    "non_stationary_price_series": 10,
+    "stationary_return_series": 10,
+    "per_ticker_adf": {
+      "AAPL": {
+        "price_adf_stat": 1.1405,
+        "price_adf_pvalue": 0.9955,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -17.7175,
+        "return_adf_pvalue": 3.48e-30,
+        "return_stationary_5pct": true,
+        "return_skew": -0.1111,
+        "return_excess_kurtosis": 6.2148,
+        "jarque_bera_stat": 4830.91,
+        "jarque_bera_pvalue": 0.0
+      },
+      "CAT": {
+        "price_adf_stat": -0.1674,
+        "price_adf_pvalue": 0.9423,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -15.6486,
+        "return_adf_pvalue": 1.607e-28,
+        "return_stationary_5pct": true,
+        "return_skew": -0.2433,
+        "return_excess_kurtosis": 4.3126,
+        "jarque_bera_stat": 2352.83,
+        "jarque_bera_pvalue": 0.0
+      },
+      "HD": {
+        "price_adf_stat": -1.2178,
+        "price_adf_pvalue": 0.6659,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -18.6535,
+        "return_adf_pvalue": 2.05e-30,
+        "return_stationary_5pct": true,
+        "return_skew": -1.0631,
+        "return_excess_kurtosis": 19.0246,
+        "jarque_bera_stat": 45776.6,
+        "jarque_bera_pvalue": 0.0
+      },
+      "JNJ": {
+        "price_adf_stat": 1.4155,
+        "price_adf_pvalue": 0.9972,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -17.6406,
+        "return_adf_pvalue": 3.76e-30,
+        "return_stationary_5pct": true,
+        "return_skew": -0.3531,
+        "return_excess_kurtosis": 8.5175,
+        "jarque_bera_stat": 9124.66,
+        "jarque_bera_pvalue": 0.0
+      },
+      "JPM": {
+        "price_adf_stat": 0.985,
+        "price_adf_pvalue": 0.9941,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -15.651,
+        "return_adf_pvalue": 1.597e-28,
+        "return_stationary_5pct": true,
+        "return_skew": -0.0846,
+        "return_excess_kurtosis": 12.642,
+        "jarque_bera_stat": 19967.83,
+        "jarque_bera_pvalue": 0.0
+      },
+      "KO": {
+        "price_adf_stat": 1.623,
+        "price_adf_pvalue": 0.9979,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -16.8166,
+        "return_adf_pvalue": 1.187e-29,
+        "return_stationary_5pct": true,
+        "return_skew": -0.6953,
+        "return_excess_kurtosis": 9.4088,
+        "jarque_bera_stat": 11299.99,
+        "jarque_bera_pvalue": 0.0
+      },
+      "MSFT": {
+        "price_adf_stat": -0.5883,
+        "price_adf_pvalue": 0.8736,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -18.7302,
+        "return_adf_pvalue": 2.031e-30,
+        "return_stationary_5pct": true,
+        "return_skew": 0.0507,
+        "return_excess_kurtosis": 8.6401,
+        "jarque_bera_stat": 9326.4,
+        "jarque_bera_pvalue": 0.0
+      },
+      "NVDA": {
+        "price_adf_stat": -0.7949,
+        "price_adf_pvalue": 0.8206,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -39.0621,
+        "return_adf_pvalue": 0.0,
+        "return_stationary_5pct": true,
+        "return_skew": 0.308,
+        "return_excess_kurtosis": 8.3424,
+        "jarque_bera_stat": 8741.04,
+        "jarque_bera_pvalue": 0.0
+      },
+      "PG": {
+        "price_adf_stat": -0.4174,
+        "price_adf_pvalue": 0.9072,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -12.4273,
+        "return_adf_pvalue": 4.012e-23,
+        "return_stationary_5pct": true,
+        "return_skew": -0.0397,
+        "return_excess_kurtosis": 9.5964,
+        "jarque_bera_stat": 11504.54,
+        "jarque_bera_pvalue": 0.0
+      },
+      "XOM": {
+        "price_adf_stat": 1.1064,
+        "price_adf_pvalue": 0.9953,
+        "price_stationary_5pct": false,
+        "return_adf_stat": -12.4068,
+        "return_adf_pvalue": 4.433e-23,
+        "return_stationary_5pct": true,
+        "return_skew": -0.2055,
+        "return_excess_kurtosis": 5.94,
+        "jarque_bera_stat": 4428.57,
+        "jarque_bera_pvalue": 0.0
+      }
+    }
+  },
+  "correlation_summary": {
+    "mean_pairwise_pearson": 0.3623,
+    "highest_correlated_pair": {
+      "pair": "KO-PG",
+      "r": 0.621
+    },
+    "lowest_correlated_pair": {
+      "pair": "JNJ-NVDA",
+      "r": 0.097
+    }
+  },
+  "volatility_vix_correlation": 0.7835,
+  "mean_universe_excess_kurtosis": 9.2639,
+  "day_of_week_mean_bps": {
+    "Mon": 8.82,
+    "Tue": 7.92,
+    "Wed": 8.59,
+    "Thu": 3.21,
+    "Fri": 6.37
+  },
+  "decision_linked_findings": [
+    "Stationarity (ADF): 10/10 Adjusted Close price series fail stationarity (p > 0.05), whereas 10/10 daily log-return series are strongly stationary (p < 0.001). Decision: Forecast stationary next-day log returns and invert back to Adjusted Close price space.",
+    "Fat Tails & Skewness: Average excess kurtosis across the universe is 9.26 (all Jarque-Bera p < 1e-10). Decision: Use Huber loss in Deep Learning models to resist return spikes, and report Empirical + Student-t VaR alongside volatility.",
+    "Volatility Clustering & VIX: 21-day realised volatility co-moves strongly with CBOE VIX (r = 0.78). Decision: Retain VIX level/change/ratio, ATR(14), and Bollinger width as regime features.",
+    "Cross-Asset Diversification: Mean pairwise return correlation is 0.36 (lowest pair JNJ-NVDA at r = 0.097). Decision: Multi-sector universe provides genuine variance reduction on the Markowitz Efficient Frontier.",
+    "Regime Shifts (STL): Clear macro drawdown regimes (2020 pandemic crash, 2022 rate-hike cycle) appear in residuals. Decision: Enforce strictly chronological 70/15/15 splits and TimeSeriesSplit CV with zero shuffling."
+  ]
+}

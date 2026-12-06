@@ -1,0 +1,6 @@
+Family,Model,RMSE,MAE,MAPE,R2,Dir_Acc_Pct,Return_MAE_bps
+Baseline,Naive Random Walk,7.1756,3.8739,1.2391,0.9984,49.86,124.02
+Classical ML,Linear / Ridge Regression,7.1883,3.8878,1.2437,0.99839,50.19,124.39
+Classical ML,Random Forest,7.2051,3.8938,1.2457,0.99838,51.58,124.53
+Classical ML,XGBoost,7.184,3.8742,1.2391,0.99839,52.19,123.93
+Classical ML,SVR (RBF Kernel),7.2189,3.901,1.2486,0.99838,50.58,124.83

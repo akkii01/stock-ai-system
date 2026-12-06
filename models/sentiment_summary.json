@@ -1,0 +1,63 @@
+{
+  "total_headlines_scored": 1458,
+  "after_close_mapped_next_session": 64,
+  "date_coverage": [
+    "2025-04-01",
+    "2026-12-04"
+  ],
+  "finbert_vader_correlation": 0.3765,
+  "label_distribution": {
+    "neutral": 774,
+    "negative": 361,
+    "positive": 323
+  },
+  "current_market_mood": {
+    "score_30d": -0.0498,
+    "regime": "Neutral",
+    "recent_30d_headlines": 243
+  },
+  "integration_ablation_test": {
+    "model_evaluated": "XGBoost Regressor (Identical 3,610 Test Forecasts)",
+    "without_sentiment": {
+      "RMSE": 7.1865,
+      "MAE": 3.8778,
+      "MAPE": 1.2399,
+      "R2": 0.99839,
+      "Dir_Acc_Pct": 51.5,
+      "Return_MAE_bps": 124.03
+    },
+    "with_sentiment": {
+      "RMSE": 7.1871,
+      "MAE": 3.878,
+      "MAPE": 1.2399,
+      "R2": 0.99839,
+      "Dir_Acc_Pct": 51.41,
+      "Return_MAE_bps": 124.03
+    },
+    "delta_mae_usd": 0.0002,
+    "delta_dir_acc_pct": -0.09,
+    "sentiment_improved_any_metric": false,
+    "news_active_subset": {
+      "active_news_test_rows": 841,
+      "without_sentiment": {
+        "RMSE": 7.7211,
+        "MAE": 4.2564,
+        "MAPE": 1.3282,
+        "R2": 0.99822,
+        "Dir_Acc_Pct": 50.42,
+        "Return_MAE_bps": 132.51
+      },
+      "with_sentiment": {
+        "RMSE": 7.7167,
+        "MAE": 4.2549,
+        "MAPE": 1.3281,
+        "R2": 0.99822,
+        "Dir_Acc_Pct": 50.42,
+        "Return_MAE_bps": 132.5
+      },
+      "delta_mae_usd": -0.0015,
+      "delta_dir_acc_pct": 0.0
+    },
+    "honest_conclusion": "Adding sparse public RSS sentiment features did not measurably reduce overall test MAE vs pure price/macro features (because historical RSS archives cover primarily 2025-2026 rather than the 2015-2023 training split). Sentiment remains valuable as an independent qualitative overlay in the Recommendation Engine (Section 12)."
+  }
+}

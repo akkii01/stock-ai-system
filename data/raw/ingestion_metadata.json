@@ -1,0 +1,87 @@
+{
+  "ingested_utc": "2026-12-05T12:35:53Z",
+  "universe": [
+    "AAPL",
+    "MSFT",
+    "JPM",
+    "XOM",
+    "JNJ",
+    "PG",
+    "NVDA",
+    "KO",
+    "CAT",
+    "HD"
+  ],
+  "benchmark": "^GSPC",
+  "volatility_index": "^VIX",
+  "macro_series": [
+    "DGS10",
+    "DGS3MO",
+    "CPIAUCSL",
+    "UNRATE"
+  ],
+  "total_price_rows": 35991,
+  "total_macro_rows": 3219,
+  "ticker_summary": {
+    "AAPL": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "CAT": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "HD": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "JNJ": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "JPM": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "KO": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "MSFT": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "NVDA": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "PG": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "XOM": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "^GSPC": {
+      "rows": 2999,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    },
+    "^VIX": {
+      "rows": 3002,
+      "start": "2015-01-02",
+      "end": "2026-12-04"
+    }
+  }
+}
